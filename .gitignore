@@ -1,0 +1,87 @@
+# Compiled Object Files
+*.o
+*.obj
+*.slo
+*.lo
+*.gch
+
+# Compiled Dynamic Libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+*.su
+*.exe
+*.exe.a
+
+# Compiled Static Libraries
+*.a
+*.lib
+
+# Dependencies
+*.d
+
+# Build directories
+build/
+dist/
+out/
+Debug/
+Release/
+x64/
+x86/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Visual Studio files
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.aps
+*.ncb
+*.opendb
+*.sln.DotSettings
+ipch/
+
+# Code::Blocks
+*.layout
+*.depend
+*.cbp
+
+# Dev-C++
+*.dev
+*.devproj
+*.devcpp
+
+# Temp files
+*.tmp
+tempCodeRunnerFile.*
+temp/
+
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# OS specific
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+desktop.ini
+
+# Output files
+*.txt
+*.log
+a.exe
+output.txt
